@@ -570,3 +570,45 @@ unsigned long pArray[] = {
    0x9216D5D9L, 0x8979FB1BL
    };
 ~~~
+
+## 参考文献
+
+ASN1  勧告 X.680: 抽象構文記法1 (ASN.1) の仕様、1994年。
+
+OIW   NIST OIW Stable Implementors Workshop（NIST OIW 実装者ワークショップ）、1994年9月、第12部 - OSセキュリティ
+
+RFC2119 RFCにおいて要件レベルを示すために使用するキーワード、S. Bradner、1997年3月。 
+
+SCHNEIER1 新しい可変長鍵64ビットブロック暗号（Blowfish）の記述、B. Schneier、Fast Software Encryption（高速ソフトウェア暗号化）、Cambridge Security Workshop 議事録（1993年12月）、Springer-Verlag社、1994年、191～204頁。 
+
+SCHNEIER2 Blowfish暗号アルゴリズム、B. Schneier、『Dr. Dobb's Journal』誌、第19巻第4号、1994年4月、38～40頁。 
+
+SCHNEIER3 Blowfish ― 1年後、B. Schneier、『Dr. Dobb's Journal』誌、1995年9月。
+
+## 著者の連絡先
+
+Bruce Schneier
+Counterpane Systems
+101 East Minnehaha Parkway
+Minneapolis, MN 55419
+USA
+
+電子メール: schneier@counterpane.com
+
+Peter Gutmann
+University of Auckland
+Private Bag 92019
+Auckland
+New Zealand
+
+電子メール: pgut001@cs.auckland.ac.nz
+
+## 完全な著作権表示
+
+Copyright (C) The Internet Society 1999. All Rights Reserved.
+
+本書およびその翻訳物は、複製して他者に提供することができる。また、本書について解説や説明を行う派生物、あるいは本書の実装を支援する派生物を作成、複製、出版、頒布することもできる。これらは、全体または一部を問わず、いかなる制限も受けない。ただし、そのような複製物や派生物すべてに、上記の著作権表示および本段落を含める必要がある。なお、本書自体を改変すること（著作権表示や、Internet Societyまたはその他のインターネット関連組織への言及を削除することなど）は認められない。ただし、インターネット標準を策定する目的で必要な場合（この場合は、インターネット標準策定プロセスにおいて定められた著作権に関する手順に従う必要がある）、あるいは英語以外の言語に翻訳する場合を除く。
+
+上記で付与された限定的な許可は永続的なものであり、Internet Society、その継承者、または譲受人によって取り消されることはない。
+
+本書および本書に含まれる情報は「現状のまま（AS IS）」提供される。Internet SocietyおよびInternet Engineering Task Force（IETF）は、明示的か黙示的かを問わず、一切の保証を行わない。これには、本書に含まれる情報の使用がいかなる権利も侵害しないという保証、商品性に関する黙示の保証、または特定の目的への適合性に関する黙示の保証などが含まれるが、これらに限定されない。
